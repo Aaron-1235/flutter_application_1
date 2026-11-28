@@ -3,14 +3,14 @@ class Sandwich {
   final String name;
   final String description;
   final double price;
-  final String imagepath;
+  final String imagePath;
 
   const Sandwich({
     required this.id,
     required this.name,
     required this.description,
     required this.price,
-    required this.imagepath,
+    required this.imagePath,
   });
 
   String get formattedPrice => '£${price.toStringAsFixed(2)}';
@@ -28,7 +28,18 @@ class Sandwich {
       name: name,
       description: description,
       price: price,
-      imagepath: imagePath,
+      imagePath: imagePath,
     );
+  }
+
+  Map<String, dynamic> toJson() {
+    final Map<String, dynamic> data = <String, dynamic>{
+      'id': id,
+      'name': name,
+      'description': description,
+      'price': price,
+      'imagePath': imagePath,
+    };
+    return data;
   }
 }
