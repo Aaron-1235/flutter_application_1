@@ -3,6 +3,7 @@ import 'package:flutter_application_1/models/sandwich.dart';
 import 'package:flutter_application_1/repositories/sandwich_repository.dart';
 
 void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
   group('SandwichRepository unit tests', () {
     test('getSandwiches returns two sandwiches', () {
       final SandwichRepository repository = SandwichRepository();
@@ -43,6 +44,16 @@ void main() {
 
       expect(sandwich, isNull);
     });
-    ;
+    
+    test('loadSandwichesFromAsset reads the bundled JSON menu', () async {
+      final SandwichRepository repository = SandwichRepository();
+      final List<Sandwich> sandwiches =
+          await repository.loadSandwichesFromAsset();
+
+      expect(sandwiches.length, 2);
+      expect(sandwiches[0].id, 'footlong');
+      expect(sandwiches[1].id, 'six-inch');
+      expect(repository.getSandwiches(), sandwiches);
+    });
   });
 }
