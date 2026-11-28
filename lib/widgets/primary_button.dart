@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_application_1/constants.dart';
-import 'package:flutter_application_1/constants.dart';
 
 class PrimaryButton extends StatelessWidget {
   final String label;
