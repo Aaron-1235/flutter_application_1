@@ -10,7 +10,7 @@ const Sandwich testSandwich = Sandwich(
   name: 'Footlong Sub',
   description: 'Classic freshly baked sub.',
   price: 10.0,
-  imagepath: 'assets/images/footlong.jpeg',
+  imagePath: 'assets/images/footlong.jpeg',
 );
 
 void main() {
@@ -30,10 +30,7 @@ void main() {
   testWidgets(
     'BasketScreen renders items and removes item when delete pressed',
     (WidgetTester tester) async {
-      const CartItem item = CartItem(
-        sandwich: testSandwich,
-        quantity: 2,
-      );
+      const CartItem item = CartItem(sandwich: testSandwich, quantity: 2);
       CartRepository.instance.addItem(item);
 
       await tester.pumpWidget(const MaterialApp(home: BasketScreen()));

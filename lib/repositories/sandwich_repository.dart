@@ -9,7 +9,7 @@ class SandwichRepository {
         description:
             'A freshly baked 12 inch sandwich filled with savoury ingredients.',
         price: 7.50,
-        imagepath: 'assets/images/footlong.jpeg',
+        imagePath: 'assets/images/footlong.jpeg',
       ),
       Sandwich(
         id: 'six-inch',
@@ -17,7 +17,7 @@ class SandwichRepository {
         description:
             'A light 6-inch sandwich made with your favourite toppings.',
         price: 4.50,
-        imagepath: 'assets/images/six_inch.jpeg',
+        imagePath: 'assets/images/six_inch.jpeg',
       ),
     ];
   }

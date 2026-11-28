@@ -8,7 +8,7 @@ const Sandwich testSandwich1 = Sandwich(
   name: 'Footlong Sub',
   description: 'Classic freshly baked sub.',
   price: 10.0,
-  imagepath: 'assets/images/footlong.jpeg',
+  imagePath: 'assets/images/footlong.jpeg',
 );
 
 const Sandwich testSandwich2 = Sandwich(
@@ -16,7 +16,7 @@ const Sandwich testSandwich2 = Sandwich(
   name: 'Six-Inch Sub',
   description: 'Six inch sub.',
   price: 6.0,
-  imagepath: 'assets/images/six_inch.jpeg',
+  imagePath: 'assets/images/six_inch.jpeg',
 );
 
 void main() {
@@ -37,14 +37,8 @@ void main() {
 
     test('adds items and calculates subtotal and delivery fee correctly', () {
       final CartRepository cart = CartRepository.instance;
-      const CartItem item1 = CartItem(
-        sandwich: testSandwich1,
-        quantity: 2,
-      );
-      const CartItem item2 = CartItem(
-        sandwich: testSandwich2,
-        quantity: 1,
-      );
+      const CartItem item1 = CartItem(sandwich: testSandwich1, quantity: 2);
+      const CartItem item2 = CartItem(sandwich: testSandwich2, quantity: 1);
 
       cart.addItem(item1);
       cart.addItem(item2);
@@ -59,10 +53,7 @@ void main() {
 
     test('removes items correctly', () {
       final CartRepository cart = CartRepository.instance;
-      const CartItem item = CartItem(
-        sandwich: testSandwich1,
-        quantity: 1,
-      );
+      const CartItem item = CartItem(sandwich: testSandwich1, quantity: 1);
       cart.addItem(item);
       expect(cart.getItems().length, 1);
 
@@ -72,4 +63,3 @@ void main() {
     });
   });
 }
-

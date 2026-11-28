@@ -9,14 +9,14 @@ void main() {
         name: 'Veggie Sub',
         description: 'Loaded with fresh vegetables.',
         price: 5.25,
-        imagepath: 'assets/images/six_inch.jpeg',
+        imagePath: 'assets/images/six_inch.jpeg',
       );
 
       expect(sandwich.id, 'veggie');
       expect(sandwich.name, 'Veggie Sub');
       expect(sandwich.description, 'Loaded with fresh vegetables.');
       expect(sandwich.price, 5.25);
-      expect(sandwich.imagepath, 'assets/images/six_inch.jpeg');
+      expect(sandwich.imagePath, 'assets/images/six_inch.jpeg');
     });
     test(
       'formattedPrice returns price prefixed with pound sign and two decimals',
@@ -26,7 +26,7 @@ void main() {
           name: 'Footlong sub',
           description: 'test desciption',
           price: 7.5,
-          imagepath: 'assets/images/six_inch.jpeg',
+          imagePath: 'assets/images/six_inch.jpeg',
         );
         expect(sandwich.formattedPrice, '£7.50');
       },

@@ -21,7 +21,7 @@ class SandwichCard extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Image.asset(
-                  sandwich.imagepath,
+                  sandwich.imagePath,
                   width: 80,
                   height: 80,
                   fit: BoxFit.cover,

@@ -80,7 +80,7 @@ void main() {
       name: 'Test Sub',
       description: 'Test description',
       price: 5.0,
-      imagepath: 'assets/images/footlong.jpeg',
+      imagePath: 'assets/images/footlong.jpeg',
     );
 
     await tester.pumpWidget(
@@ -100,7 +100,7 @@ void main() {
       name: 'Test Sub',
       description: 'Test description',
       price: 5.0,
-      imagepath: 'assets/images/footlong.jpeg',
+      imagePath: 'assets/images/footlong.jpeg',
     );
 
     await tester.pumpWidget(

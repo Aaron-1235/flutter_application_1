@@ -6,11 +6,11 @@ import 'package:flutter_application_1/repositories/cart_repository.dart';
 import 'package:flutter_application_1/screens/order_screen.dart';
 
 const Sandwich testSandwich = Sandwich(
-  id: 'test', 
-  name: 'Test Sub', 
-  description: 'Test description', 
-  price: 5.0, 
-  imagepath: 'assets/images/footlong.jpeg',
+  id: 'test',
+  name: 'Test Sub',
+  description: 'Test description',
+  price: 5.0,
+  imagePath: 'assets/images/footlong.jpeg',
 );
 
 void main() {
@@ -71,4 +71,3 @@ void main() {
     expect(find.text('Added 2 Test Sub to basket'), findsOneWidget);
   });
 }
-

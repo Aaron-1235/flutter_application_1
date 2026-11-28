@@ -19,13 +19,13 @@ void main() {
       expect(footlong.id, 'footlong');
       expect(footlong.name, 'Footlong Sub');
       expect(footlong.price, 7.50);
-      expect(footlong.imagepath, isNotEmpty);
+      expect(footlong.imagePath, isNotEmpty);
 
       final Sandwich sixInch = sandwiches[1];
       expect(sixInch.id, 'six-inch');
       expect(sixInch.name, 'Six-Inch Sub');
       expect(sixInch.price, 4.50);
-      expect(sixInch.imagepath, isNotEmpty);
+      expect(sixInch.imagePath, isNotEmpty);
     });
 
     test('getSandwichById returns matching sandwich when id exists', () {
