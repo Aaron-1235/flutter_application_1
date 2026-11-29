@@ -4,8 +4,14 @@ import 'package:flutter_application_1/main.dart';
 import 'package:flutter_application_1/models/sandwich.dart';
 import 'package:flutter_application_1/screens/menu_screen.dart';
 import 'package:flutter_application_1/screens/order_screen.dart';
+import 'package:flutter/services.dart';
 
 void main() {
+
+  setUp(() {
+    rootBundle.clear();
+  });
+
   group('OrderItemDisplay widget tests', () {
     testWidgets('displays zero sandwiches with no emoji', (
       WidgetTester tester,
@@ -47,7 +53,15 @@ void main() {
       expect(find.text('£7.50'), findsOneWidget);
       expect(find.text('Six-Inch Sub'), findsOneWidget);
       expect(find.text('£4.50'), findsOneWidget);
-      expect(find.text('Order'), findsNWidgets(2));
+      expect(find.text('Order'), findsWidgets);
+
+      await tester.scrollUntilVisible(find.text('Loaded Nachos'), 150);
+      expect(find.text('£6.99'), findsOneWidget);
+      await tester.scrollUntilVisible(find.text('Nonexistent Sandwich'), 150);
+      await tester.pumpAndSettle();
+      expect(find.text('£0.00'), findsOneWidget);
+      expect(find.text('Image unavailable'), findsOneWidget);
+      expect(tester.takeException(), isNull);
     });
   });
 

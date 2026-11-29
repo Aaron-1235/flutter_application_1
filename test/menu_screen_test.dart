@@ -4,8 +4,13 @@ import 'package:flutter_application_1/screens/basket_screen.dart';
 import 'package:flutter_application_1/screens/menu_screen.dart';
 import 'package:flutter_application_1/widgets/sandwich_card.dart';
 import 'package:flutter_application_1/screens/settings_screen.dart';
+import 'package:flutter/services.dart';
 
 void main() {
+  
+  setUp(() {
+    rootBundle.clear();
+  });
   testWidgets('MenuScreen shows the sandwich list, settings button and a basket button', (
     WidgetTester tester,
   ) async {
